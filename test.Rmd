@@ -1,0 +1,742 @@
+---
+title: "Identifying necessary and sufficient conditions for complex interventions achieving impacts: applying Qualitative Comparative Analysis of performance-base financing"
+subtitle: "draft"
+author: 
+  - Lucas Sempé^[Institute for Global Health and Development, Queen Margaret University, lsempe@qmu.ac.uk]
+  - Karin Diacounu^[Plan International]
+  - Sophie Witter^[Institute for Global Health and Development, Queen Margaret University]
+date: "05/10/22 (Update: `r format(Sys.time(), '%d/%m/%y')`)"
+output:
+  pdf_document:
+    latex_engine: xelatex
+  html_document:
+    df_print: paged
+editor_options:
+  chunk_output_type: console
+  markdown: 
+    wrap: 72
+bibliography: references.bib
+csl: ama.csl
+---
+
+```{r setup, include=FALSE}
+
+knitr::opts_chunk$set(echo = F, warning = F, message = F)
+
+library(SetMethods)
+library(QCA)
+library(readxl)
+library(tidyverse)
+```
+
+```{r data}
+
+source("01_data.R")
+
+
+```
+
+# Introduction
+
+Performance based financing (PBF) are schemes that link funds or
+payments to service providers to results achieved. PBF have been
+progressively in the last two decades used by international donors and
+national governments in Global Health as a means to align incentives of
+health workers and providers with public health goals [@witter2012].They
+are complex interventions due to targeting multiple outcomes via
+numerous mechanisms, and involving different stakeholders across health
+systems [@diaconu2022].
+
+Recent synthesis reviews have assessed the impacts of PBF schemes
+finding mixed evidence in terms of effectiveness [@diaconu2021;
+@singh2021]. For example, there is little evidence on improvement of
+health outcomes while there is some low certainty evidence of PBF
+schemes improving delivery, use of health services and service quality.
+
+@diaconu2021 identify that PBF schemes are highly heterogeneous in terms
+of implementation and its effectiveness depends on different variables.
+In this study we aim to address this heterogeneity by identifying common
+pathways (and also the combination of them) that lead to successful
+outcomes, understood as significant changes in the provision of services
+and health indicators. In a similar way, @kovacs2020 identify different
+relevant features of PBF schemes, organising a typology based on five
+design features, namely: what is incentivised; who is incentivised;
+payment attributes; basis of payments; and, finally, gaming safeguarding
+procedures.
+
+In this study, we will explore if certain combinations of these features
+are present on successful or unsuccessful previously studied PBF schemes
+using the Qualitative Comparative Analysis (QCA) methodology. QCA is an
+approach to analyse a social reality based on identifying relations
+between phenomena in terms of necessity, sufficiency, and combinations
+of both. It is a case-oriented methodology that allows to make
+systematic comparisons across cases and focus on the causal
+identification conditions across cases that produce certain outcomes of
+interest.
+
+QCA presents three relevant features that makes it appropriate for the
+analysis of complex interventions: conjunctural causality, equifinality,
+and asymmetry [@ragin2008]. The first dimension implies that QCA looks
+beyond individual causation to look at a conjunction of conditions that
+produce outcomes. The second dimension means that potentially there may
+be different paths to explain the same given outcome. Finally, asymmetry
+implies that the presence versus absence of attributes may play
+different roles in the occurrence of outcomes depending on which other
+conditions they occur with. In this study we aim to show how QCA may be used for analyses of complex
+interventions such as PBF, and, at the same time, provide some insights
+to unpack the complexity of PBF schemes.
+
+# Methods
+
+We follow Rihoux and Ragin's [@rihoux2009] steps for performing a QCA
+analysis:
+
+1.  Building the data table;
+2.  Constructing 'truth tables';
+3.  Resolving contradictory configurations;,
+4.  Boolean minimisation;
+5.  Consideration of the 'logical remainders' cases; and,
+6.  Interpretation of results.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+We used a mixed-type of qualitative comparative analysis to identify relevant conditions for success and non-success of the implementation process. 
+
+FsQCA assists researchers in
+classifying a gradual presence of a condition by assigning continuous membership values in a specific condition in the interval between 0.0 (non-membership) and
+1.0 (full membership). 
+
+Crisp set QCA (csQCA) is an
+alternative approach that treats cases as either fully in
+or out of a set (i.e. a condition or outcome is present or
+not present, respectively) based on definitions provided
+by the researchers. 
+
+Therefore, only values of “0” or “1”
+are assigned to the conditions. In our study, our investigated conditions were assessed as continuous out
+comes. 
+
+To maintain the variance in the data, we chose
+fsQCA instead of csQCA.
+
+For a more detailed description
+of QCA in general and fsQCA in particular, see Kane et
+al. [35], Ragin [34], and Weiner et al. [37]. The data processing and analysis proceeded in six steps (Fig. 1).
+
+
+However, these values represent the extent to which a
+single category is present in a given case, not whether a specific category of a
+condition is present. [
+
+
+
+
+
+## Data
+
+Our case studies were selected from a recent Cochrane review on PBF for
+health services in Low- and Middle- Income countries
+(LMICs)[@diaconu2021]. They identified and studied 59 studies across
+different outcomes such as effects on health, delivery and utilization
+of health services, quality of care, and resource use. In this study we
+use 23 studies that portray outcomes related either to the utilization
+and delivery of antenatal care (22 studies[@bernal2018; @binyaruka2015;
+@bonfrer2014; @bonfrer2014a; @chansa2015;
+@cruzadodelavega2017;@dewalque2017; @engineer2016; @falisse2014;
+@friedman2016; @friedman2016b; @gertler2014;@huillery2017; @khim2018;
+@lagarde2015;@matsuoka2013; @mcmahon2016;@mohanan2017; @rusa2009;
+@steenland2017; @zang2015; @zeng2018]) and/or institutional delivery
+(19 studies [@bernal2018; @binyaruka2015;
+@bonfrer2014; @bonfrer2014a; @chansa2015;
+@dewalque2017; @engineer2016; @falisse2014;
+@friedman2016; @friedman2016b; @gertler2014;@huillery2017;
+@mcmahon2016;@mohanan2017; @rusa2009;
+@steenland2017; @zang2015; @zeng2018;@ir2015]).
+
+We study *X* outcomes. 
+
+• Build on data collated and collected as part of Cochrane review
+(searches, selection, extraction, etc.)
+
+• Select a series of outcomes for which multiple studies have collected
+data
+
+• Draw on the article by Kovacs et al [@kovacs2020] to define
+intervention related conditions; draw on our extracted data to define
+critical context specific conditions; from initial long-list we further
+triangulate against a P4P realist review, select the top 10 conditions
+we want to examine
+
+From an initial long-list we further triangulate against a P4P realist
+review, select 6 conditions we want to examine. Conditions were chosen
+based on relevance, availability within studies and the ability to make
+them comparable across studies.
+
+• Authorship group calibrates the levels for each of the conditions in
+line with fuzzy set recommended levels
+
+• Two independent raters apply the above to extracted data to create a
+truth table
+
+• Fuzzy set analyses to identify patterns within the data, including
+necessary and sufficient conditions
+
+
+## Calibration
+
+
+
+## Data analysis
+
+In using QCA, we followed the guidance offered by Thomas, O'Mara- Eves
+and Brunton (2014)5 in which 6 stages of analysis are outlined, covering
+data preparation, analysis and testing the robust-ness of the synthesis.
+As is customary, we examined pathways both to most effectiveness and to
+least effectiveness for each QCA model. We also focused on sufficient
+causation over necessary causation, as ne-cessity is difficult and
+unrealistic to theorize in complex interventions. (Necessary causation
+suggests a set of conditions within which every instance of the outcome
+occurs, an assertion that requires strong the-oretical and empirical
+justification, whereas sufficient causation sug-gests a set of
+conditions representing one of possibly several pathways to the
+outcome.) All analyses were undertaken using package---fuzzy---in Stata
+v147 (StataCorp, College Station, TX).*
+
+[@thomas2014]
+
+It is good practice to establish different consistency thresholds for
+necessity and sufficiency analyses and to not interpret subset relations
+that do not meet these thresholds. For necessity analysis, a consistency
+benchmark of at least \>0.90 is recommended, as is a high coverage
+measure to indicate that the potential necessary condition is
+empirically relevant (Ragin, 2008; Schneider and Wagemann, 2012; for an
+empirical example, see Greckhamer, 2016). For sufficiency analysis, a
+fairly well-established consistency benchmark is $\geq$ 0.80 for raw
+consistency (Ragin, 2000, 2008). In fuzzy set analysis, it is also
+important to consider PRI (proportional reduction in inconsistency)
+scores to avoid simultaneous subset relations of configurations in both
+the outcome and its absence. 
+
+PRI consistency scores should be high and
+ideally not too far from raw consistency scores (e.g. 0.7);
+configurations with PRI scores below 0.5 indicate significant
+inconsistency. In addition, researchers need to decide on a case
+frequency threshold for a configuration to be included in the
+sufficiency analysis. While in small-N QCA studies this threshold is
+typically one case, in large-N QCA studies setting this threshold
+implies a trade-off between more parsimonious findings and the inclusion
+of relatively rare configurations. While this trade-off may be
+approached differently depending upon research questions, it is
+recommended that a threshold is chosen that retains at least 80% of the
+cases (Greckhamer et al., 2013), though preferably more. Finally, when
+theoretical rationales warrant the consideration of necessity relations,
+necessity analysis should be conducted prior to sufficiency analysis.
+
+# Ideas
+
+Set-theoretic methods operate on membership scores of elements in sets;
+causal relations are modeled as subset or superset relations; necessity
+3 and sufficiency or INUS and SUIN conditions are at the center of
+attention. The use of set theory focuses attention on unraveling
+causally complex patterns in terms of equifinality , conjunctural
+causation , and asymmetry . Set theory can be useful for concept
+formation, the creation of typologies, and causal analysis.
+
+QCA is both a research approach and a data analysis technique. The
+plausibility of findings from a QCA as a technique much depends on the
+quality of the work done before and after the analysis, i.e., QCA as a
+research approach . QCA aims at a causal analysis, operates with truth
+tables, and makes use of logical minimization procedures. In this way,
+it can be distinguished from other set-theoretic methods, all of which
+employ some, but never all, defining features of QCA. The motivation for
+using QCA should be the researcher's interest in set relations rather
+than the number of cases under investigation. QCA can be applied to the
+analysis of a mid-sized number of cases without violating any of its
+assumptions. It can also be used for analyzing large-N data.
+
+In crisp-set QCA (csQCA), only the membership values of 1 and 0,
+indicating perfect membership and perfect non-membership in a set
+(respectively) can be used. In fuzzy-set QCA (fsQCA), differentiations
+between 0 and 1, expressing the degree of presence or absence of the
+concept in a specific case, can be made. Fuzzy sets take into account
+the fact that most social science concepts establish qualitative
+differences between cases in principle, but that cases manifest
+adherence to these criteria in various degrees.
+
+The use of set theory in the social sciences requires a different
+perspective on concepts: cases are assessed with regard to their
+membership in previously defined sets. Crisp sets are restricted to the
+membership values 1 (full membership of a case in a set) and 0 (full
+non-membership). This ultimately requires the definition of all concepts
+as dichotomies. Fuzzy scales possess three qualitative anchors-- the
+complete presence of a concept (1), its complete absence (0), and the
+point of indifference (0.5)-- with quantitative gradings representing
+the degree of presence of the concept. Verbal descriptions ("linguistic
+qualif iers") help to connect the quantitative assessment to natural
+language. Crisp sets can be seen as special cases of fuzzy sets. Thus,
+the rules for fuzzy sets are more general and subsume those for crisp
+sets. A fuzzy-set membership score does not express the probability of a
+case's membership in a set. Fuzzy scores and probabilities express
+different aspects of uncertainty. The uncertainty expressed in fuzzy
+sets stems from conceptual rather than empirical imprecision, which, in
+turn, is inherent to most verbally defined concepts-- especially those
+in the social sciences.
+
+1 Fully in 0.9 Almost fully in 0.8 Mostly in 0.6 More in than out 0.5
+Crossover: neither in nor out 0.4 More out than in 0.2 Mostly out 0.1
+Almost fully out 0 Fully out
+
+The calibration of fuzzy-set membership scores has to be based on
+theoretical knowledge and empirical evidence. Obvious facts, accepted
+social scientific knowledge, and the researchers' own data collection
+process all inform the calibration process. Statistical distributions
+and parameters of underlying quantitative data can provide useful
+information for calibration. However, an automatic transformation of
+quantitative scales or the default use of statistical parameters in the
+calibration process is strongly discouraged, as this does not fulfill
+the requirement of using calibration criteria that are external to the
+data and is thus unlikely to lead to set-membership scores that reflect
+the meaning of the concept that is meant to be captured. A number of
+mathematical problems further discourage such procedures. The direct and
+indirect methods of calibration can be applied when interval-scale data
+are at hand and when fuzzy sets (as opposed to crisp sets ) are
+calibrated. These semi-automatic ways of transposing quantitative data
+into set-membership values are a valuable addition to the set-theoretic
+method toolset. Set-membership scores hinge upon the definition of the
+precise location of the qualitative anchors, which, in turn, are
+determined based on knowledge outside of the data. Thus, conceptual and
+theoretical knowledge remains the most important feature in these
+semi-automated calibration techniques.
+
+Set theory is closely related to the logic of propositions and Boolean
+algebra. In all three mathematical sub-disciplines, it is possible to
+formulate set relations and basic operations. In set theory, these are
+called " intersection ," if they are based on the logical AND ; " union
+" in case of the logical OR ; a "complementary set" (or, more simply, a
+" complement ") if the opposite of a set is expressed; and a "subset" if
+one set fully includes another one. The membership value of a case in an
+intersection of sets is determined by the minimum of all its memberships
+values in the components (Boolean or fuzzy multiplication). The
+membership value of a case in a union of sets is determined by the
+maximum of all its membership values in the components (Boolean or fuzzy
+addition). The membership value of a case in the complement of a set can
+be calculated by subtracting the original membership value from 1. The
+latter implies that the Rule of the Excluded Middle does not hold for
+fuzzy sets. All the operations can also be combined with one another. As
+in linear algebra, multiplication prevails over addition. For the
+logical AND and the logical OR, the commutativity , associativity , and
+distributivity rules hold. Subset and superset relations help us to
+analyze necessary and sufficient conditions.
+
+In crisp-set logic and in everyday thinking, a condition is sufficient
+if, whenever the condition is present, the outcome is also present.
+Formally, a condition is sufficient, if $X \leq Y$ for all cases. This
+denotes an asymmetrical relationship . In the representational form of
+Venn diagrams , X is a subset of Y. In an XY plot , all cases fall above
+or onto the main diagonal. A condition is necessary , if, whenever the
+outcome is present, the condition is also present. Formally, a condition
+is necessary, if $X \geq Y$ for all cases. This also denotes an
+asymmetrical relationship . In a Venn diagram , Y is a subset of X. In
+an XY plot , all cases fall below or onto the main diagonal.
+
+Three elements render the specific form of causality in QCA particularly
+relevant: equif inality refers to the characteristic that various
+(combinations of) conditions imply the same outcome; conjunctural
+causation draws our attention to the fact that conditions do not
+necessarily exert their impact on the outcome in isolation from one
+another, but sometimes have to be combined in order to reveal causal
+patterns; asymmetrical causation implies that both the occurrence and
+the non-occurrence of social phenomena require separate analysis and
+that the presence and absence of conditions might play crucially
+different roles in bringing about the outcome.
+
+These aspects also enable us to analyze INUS and SUIN conditions with
+the help of QCA. INUS conditions are defined as insufficient but
+necessary parts of a condition which is itself unnecessary but
+sufficient for the result; SUIN conditions refer to sufficient, but
+unnecessary, parts of a factor that by itself is insufficient, but
+necessary, for the result. Causally complex results produced by
+set-theoretic methods differ from those produced by standard statistical
+(regression-based) approaches. While more advanced quantitative
+techniques can mimic some aspects of causal complexity, achieving all of
+them simultaneously is a challenging and still unresolved task. However,
+no form of causality induced by the choice of method can be considered
+superior per se. Instead, researchers should choose the method that
+rests on assumptions which are most in line with their research
+question. If hunches about necessary and sufficient conditions exist
+(and there are many research fields for which this is the case, as
+Goertz and Starr 2003 and Seawright 2002b : 180f., show), then
+set-theoretic methods are a plausible choice.
+
+Truth tables are an important tool in QCA. Although they look similar to
+crisp-set data matrices, they express a different type of information.
+While the single rows in data matrices correspond to actual cases (or
+units of observation), in truth tables, single rows denote logically
+possible configurations of conditions . Three steps are needed in order
+to construct a truth table: First, all $2 \hat k$ logically possible AND
+combinations of conditions are written down, with k being the number of
+conditions. Second, each case is assigned to the truth table row in
+which it has the highest membership. This is straightforward in
+crisp-set QCA because each case is a full member of one row and a full
+non-member of all the other rows. In fuzzy-set QCA, cases usually have
+partial membership in all rows but they can have a membership of higher
+than 0.5 in only one row. Cases are therefore attributed to this one row
+to which they fit best. (Exception: if one or more conditions are given
+a fuzzy value of 0.5, then the case will not have a membership value of
+greater than 0.5 in any ideal type.) Third, for each row the outcome
+value has to be defined. It is 1 for all rows that are a subset of, and
+thus sufficient for, the outcome and 0 otherwise. These three steps
+yield a truth table that can be subjected to analysis, regardless of
+whether the underlying data consist of crisp or fuzzy sets.
+
+The Quine--McCluskey algorithm uses the simplification rules of Boolean
+expressions on the truth table . It starts out by listing all
+configurations of conditions for which sufficiency has been confirmed.
+Subsequently, the logical expression is minimized, with the help of the
+rules of Boolean algebra. Examining prime implicants often makes
+possible further simplifications that are not apparent at a first
+glance. Factoring out those INUS conditions that appear in all
+sufficient paths does not show that a condition is necessary for the
+outcome. Because of this, necessary and sufficient conditions must be
+examined separately. **It is recommended that analyses of necessary
+conditions be performed before analyses of sufficient conditions.**
+
+**The non-occurrence of the outcome has to be analyzed separately**.
+Only when there are neither configurations lacking any empirical cases
+nor contradictory truth table rows can DeMorgan's law be applied. Note
+that the information contained in any given truth table can be expressed
+through different solution terms. The principles of logical minimization
+ensure that these formulas are logically equivalent and differ only in
+the degree of complexity. The decision about which of these solution
+terms to put at the center of the substantive interpretation needs to be
+guided by theoretical and substantive considerations.
+
+In dealing with contradictory truth table rows , a decision must be made
+before any logical minimization of the truth table is undertaken on how
+to approach these contradictory rows. Some of the strategies for
+resolving contradictions include approaches that better specify the
+conditions in the explanatory model or the case selection with regard to
+the reference population. Consistency measures will be of additional
+help in making decisions about contradictory rows. Consistency scores
+should not replace, but rather complement, the qualitative strategies
+for dissolving contradictions.
+
+Consistency provides a numerical expression for the degree to which the
+empirical information deviates from a perfect subset relation. This
+information plays a crucial role when deciding which truth table rows
+can be interpreted as sufficient conditions and can thus be included in
+the logical minimization process. With crisp sets , inconsistency by
+default stems from logically contradictory cases. With fuzzy sets , it
+does not have to. Therefore, researchers are advised to check for the
+presence of true logically contradictory cases, in addition to the
+consistency value, before attributing the status of a sufficient
+condition to a truth table row. Consistency can be calculated for single
+conditions as well as for more complex statements. Researchers should
+justify their consistency threshold by making reference to
+researchspecific features, such as the strengths of theoretical
+expectation and the quality of the data. The consistency value for
+sufficient conditions should preferably be higher than 0.75.
+
+The consistency measure for necessary conditions assesses the degree to
+which the empirical information at hand is in line with the statement of
+necessity, i.e., how far the outcome can be considered a subset of the
+condition. As in the case of sufficiency , with fuzzy sets , the
+parameter takes into account both how many cases deviate from the
+pattern of necessity and how strongly they deviate. The formulas for
+consistency of necessity, on the one hand, and coverage of sufficiency ,
+on the other, are mathematically identical but have different
+substantive interpretations.
+
+The standard coverage measure for necessary conditions is better
+interpreted as a measure of the relevance of a necessary condition. High
+values indicate relevance, whereas low values indicate trivialness .
+Conditions that pass the consistency test as a necessary condition
+should not be deemed to be relevant necessary conditions unless they
+also obtain a high value in the relevance measure. The coverage measure
+for necessity captures only one source of trivialness, though. It
+detects whether the outcome set is much smaller than the condition set
+but is not capable of capturing whether both the condition and the
+outcome are (close to) universal sets.
+
+Consistency is the central measure for the assessment of set relations.
+Only if consistency is satisfactory should coverage be calculated. Often
+it is not possible to achieve high values for the consistency and
+coverage measures at the same time. Indeed, there is a tradeoff between
+the two: to increase consistency often means to decrease coverage and
+vice versa. Parameters of fit are not an end in themselves. The main
+focus should always be on the cases under study. Researchers should
+identify the cases that contribute to inconsistency and to low coverage.
+
+Logical remainders are truth table rows without enough cases in them
+that have a membership of higher than 0.5 in that row. The decision of
+how many cases with high membership a row must have depends on the
+characteristics of the research project, and mostly on the overall
+number of cases. Since QCA is largely applied to a mediumsized number of
+cases, the most often used frequency threshold is a minimum of one case
+per row.
+
+Impossible remainders describe hypothetical "cases" whose existence
+defies commonsense knowledge about the world (e.g., pregnant men, a
+country that is both rich and poor at the same time, or a tropical
+village in the Himalayas). Arithmetic and clustered remainders could
+potentially exist in the empirical world as we know it, but cannot be
+empirically observed. This is because either the number of logically
+possible combinations outnumbers the cases at hand (arithmetic
+remainders), and/or past historical, social, cultural, and other
+processes have so far prevented their occurrence (clustered remainders).
+
+In the presence of limited diversity , the same truth table can yield
+different solution terms , depending on the assumptions made about the
+logical remainders . None of these solutions ever contradicts the
+empirical evidence at hand. The conservative solution does not rest on
+any assumption about the logical remainders and is the subset of all the
+other solution terms. The solution for which all logical remainders have
+been included in the logical minimization is a superset of all other
+solutions. Solution terms that rest on assumptions on some, but not all,
+remainders form subset relations with some, but not all, of the other
+solution terms.
+
+Solution terms differ in their degree of complexity. The least complex
+solution is called the most parsimonious solution . The dimension of
+complexity does not run parallel to the dimension of subset relations
+
+Intermediate solutions can be crafted in two ways. We can drop from the
+conservative solution any of those single conditions that do not appear
+in the most parsimonious solution and are in line with the directional
+expectations . Or we can screen all simplifying assumptions that go into
+the most parsimonious solution term and accept only those that can be
+classified as easy counterfactuals . Both strategies yield the same
+intermediate solution. In research practice, relevant software packages
+can be used for putting the notion of directional expectations into
+practice. As long as no outcome value is altered for the empirically
+observed truth table rows , no solution term that is produced by
+changing assumptions on logical remainders can ever contradict the
+empirical evidence at hand. The intermediate solution has various
+important properties. It is a subset of the most parsimonious and a
+superset of the conservative solution. It is less parsimonious than the
+most parsimonious solution and more parsimonious than the conservative
+solution. Unlike the most parsimonious solution, it does not rest on
+difficult counterfactuals . Unlike the conservative solution, it
+incorporates theoretical hunches in the form of easy counterfactuals.
+
+The Truth Table Algorithm is the central tool to analyze sufficient
+conditions and consists of the three steps. First, the data matrix is
+converted into a truth table . Second, each truth table row is
+classified either as a logical remainder , as consistent for the outcome
+of interest, or as not consistent. Third, the truth table is logically
+minimized . The Truth Table Algorithm can be applied both to crisp and
+fuzzy sets . Dichotomizing fuzzy sets and executing a crisp-set analysis
+lead to different results. The outcome and the non-occurrence of the
+outcome have to be analyzed separately. Based on the Truth Table
+Algorithm, necessary conditions are commonly not correctly identified.
+
+The Standard Analysis risks producing results based on untenable
+assumptions . This concerns both the most parsimonious and the
+intermediate solution . Assumptions can be untenable because they are
+implausible (i.e., they contradict common sense), are incoherent with
+findings for necessity, or because they are contradictory assumptions .
+The **Enhanced Standard Analysis (ESA)** restricts the choice of logical
+remainders for counterfactuals by excluding any remainder that would
+create untenable assumptions.
+
+### 
+
+## inclN RoN covN
+
+1 STB 0.920 0.680 0.707 2 LIT*STB 0.915 0.800 0.793 3 DEV + URB + IND
+0.903 0.704 0.716 --------------------------------------- This is an
+interesting example that is worth discussing, for several things are
+happening and all are important. To begin with, it can be noticed that
+the conjunction LIT*STB is necessary, but the atomic condition LIT is
+not part of this list of relevant necessary expressions.
+
+Although a bit counter-intuitive, it does makes logical sense. If a
+conjunction is necessary, this logically implies the atomic conditions
+are also necessary. And that is absolutely true, since the inclusion
+score for the atomic condition LIT is 0.991, which is a very high
+inclusion score that without any doubt renders LIT as a necessary
+condition.
+
+A third and perhaps most important thing that happened is that most of
+the disjunctions disappeared from the resulting list of relevant
+necessary expressions. Although necessary, some of them are highly
+irrelevant, for example the disjunctive expression urb+IND with a very
+high inclusion score of 0.989 but a very low relevance score of 0.157.
+This is a perfect example of illogical disjunction, for it is very
+difficult to make any logical and theoretical sense for the union
+between low urbanisation (urb) and high industrialisation (IND), and
+their relationship as a necessary expression for the survival of
+democracy. Similar illogical unions are those between the high level of
+development (DEV) and low level of urbanisation (urb) or with a low
+level of industrialisation (ind). But necessary conditions are not
+always relevant. Air is a necessary condition for a battle, but it is
+also completely irrelevant for the set of conditions that lead to a
+battle. This is a similar situation, where LIT (literacy) is a necessary
+but irrelevant con
+
+# Findings
+
+• Conditions identified (what are the conditions we identified as
+needing to be explored + why did we choose/why not)
+
+• Truth table generated
+
+• Necessary and sufficient conditions
+
+### BOTH
+
+```{r}
+
+source("analysis_both.R")
+source("analysis_both_f.R")
+
+source("analysis_anc.R")
+source("analysis_anc_f.R")
+
+source("analysis_institutional.R")
+source("analysis_institutional_f.R")
+
+
+```
+
+
+
+```{r}
+
+solutions_anc
+
+#solutions_anc_fuzzy
+
+solutions_institutional
+
+#solutions_institutional_fuzzy
+
+solutions_both
+
+#solutions_both_fuzzy
+
+```
+
+
+```{r}
+
+solutions_both
+
+
+suin_results_both
+
+SUIN_ny
+
+```
+
+Analysis on ~Y finds that hw_pay[0], facility [1] and ind[1] are necessary for ~Y. This means they are a necessity for the absence of Y.
+
+
+
+
+
+
+
+Utilising cut-off parameters to find enough consistency and avoid
+finding trivial relationships, We did not find either single necessary
+conditions or a combination of conditions (as a conjunction, which is an
+intersection of two or more sets, or in disjunction which is a union of
+two or more sets).
+
+The analysis of sufficiency is the main purpose of the QCA methodology,
+to find the minimal configurations of conditions that are sufficient for
+a given outcome. All main algorithms, to create a truth table, or to
+produce a logical minimization (to name just the more important ones)
+are designed around finding sufficiency relations.
+
+Our analysis of sufficiency starts by
+
+
+The most complex situation that we observe is found in combination 3.
+Nine conditions led to the high use of e-health services in Estonia. The
+other two combinations possess fewer conditions: only TRAINING and
+MHEALTH are found in both.
+
+Table 6 Data set Full size table Table 7 Results of the analytical
+procedure Full size table Combination 1 is found in Latvia and Slovenia,
+while combination 2 is found in Hungary. Then, we searched for
+parsimonious solutions, which refer to any causal combination that uses
+at least some of the causal conditions specified in the complex solution
+as a valid solution of the truth table, as long as it contains all of
+the causal conditions specified in the parsimonious solution. Nine such
+solutions appeared. In Estonia and Hungary, national e-health
+information system (HIS) policy and the established telehealth programme
+(TELEPROG) are crucial conditions for achieving the outcome. In Latvia
+and Slovenia, eight parsimonious combinations emerged. In two of them,
+the key conditions are related to both established m-health programmes
+and pre- and in-service training.
+
+In the next four combinations, the condition related to legally defined
+medical jurisdiction, liability or reimbursement of e-health services
+(MED_JURIS) was found. This condition is also present in the next
+combination, along with established m-health programmes (although a
+national information system or policy is not reported). In the last
+parsimonious combination, established m-health programmes appear, but
+the sharing of digital data between health professionals in other health
+services in the same country via EHR is not regulated.
+
+We also generated four parsimonious solutions. In the first solution,
+low e-health service use is connected with a lack of established
+TELEPROG and MHEALTH programmes. In the second, the lack of both
+established telehealth programmes and legally defined medical
+jurisdiction, liability or reimbursement of e-health services occur. The
+third is related to the lack of a national information system and
+legally defined medical jurisdiction, liability or reimbursement of
+e-health services. The last includes the cases in which the sharing of
+digital data between health professionals in other health services in
+the same country through the use of an HER is regulated, but a national
+information system is missing.
+
+**All studies justified how the selection of cases had been made; for
+those not using the full available population of cases, this was in
+general (appropriately) done theoretically: following previous research
+[52]; purposively to include a range of positive and negative outcomes
+[41]; or to include a diversity of cases [58]. In identifying conditions
+leading to effective/not effective interventions, one purposive strategy
+was to include a specified percentage or number of the most effective
+and least effective interventions (e.g. [36, 40, 51, 52]). Discussion of
+calibration of set membership scores was judged adequate in 15 cases,
+and inadequate in 11; 10 reported raw data matrices in the paper or
+supplementary material; 21 reported truth tables in the paper or
+supplementary material. The majority (n=21) reported at least some
+detail on the coverage (the number of cases with a particular
+configuration) and consistency (the percentage of similar causal
+configurations which result in the same outcome). The majority (n=21)
+included truth tables (or explicitly provided details of how to obtain
+them); fewer (n=10) included raw data. Only five studies met all six of
+these quality criteria (evidence of familiarity with cases,
+justification of case selection, discussion of calibration, reporting
+truth tables, reporting raw data matrices, reporting coverage and
+consistency); a further six met at least five of them.**
+
+# Discussion
+
+# Conclusions
+
+# References
+
+::: {#refs}
+:::
+
+# Appendices
